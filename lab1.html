@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пример сайта с регистрацией</title>
+    <style>
+        * {box-sizing: border-box;}
+        body {font-family: Arial, Helvetica, sans-serif; text-align: center; background-color: #f4f4f4; min-height: 100vh; display: flex; align-items: center; justify-content: center;}
+        form {background-color: white; max-width: 400px; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+        label {display: block; margin-top: 15px; font-weight: bold;}
+        input, select {width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 4px;}
+        button {margin-top: 20px; padding: 10px 20px; background-color: #007BFF; color: white; border: none; border-radius: 4px; cursor: pointer;}
+        button:hover {background-color: #0056b3;}
+    </style>
+</head>
+<body>
+    <form onsubmit="return false;" autocomplete="off">
+        <h2>Регистрация пользователя</h2>
+        <label for="fname">Имя:</label>
+        <input type="text" id="fname" placeholder="Ваше имя">
+
+        <label for="lname">Фамилия:</label>
+        <input type="text" id="lname" placeholder="Ваша фамилия">
+
+        <label for="gender">Пол:</label>
+        <select id="gender">
+            <option value="" disabled selected>Выберите пол</option>
+            <option value="m">Мужской</option>
+            <option value="f">Женский</option>
+        </select>
+
+        <label for="passport">Паспортные данные:</label>
+        <input type="text" id="passport" placeholder="Серия и номер паспорта (только для примера)" disabled readonly>
+
+        <button onclick="alert('Регистрация успешно завершена!'); return false;">Завершить регистрацию</button>
+    </form>
+</body>
+</html>
